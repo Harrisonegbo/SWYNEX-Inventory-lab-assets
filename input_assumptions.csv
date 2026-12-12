@@ -1,0 +1,12 @@
+Item,Recorded assumption,Explanation
+Input file,practice-data(1).csv,Supplied source file; retained unchanged as a separate copy in the deliverables.
+Record count,24,Matches the 24 records stated in the learning guide.
+Field count,6,"event_id, asset, service, severity, event_type, decision; field names retained exactly."
+Asset definition,Distinct values in asset field,"Only LAB-01, LAB-02 and LAB-03 are entered as assets."
+Asset owner,Not supplied,No owner field or owner mapping is present; owners are not guessed or invented.
+Units,Not specified,All six fields are categorical/text identifiers; no numeric measurement units are supplied.
+Allowed categories,Observed values only,"Values observed in this file are used for test checks, not asserted as authoritative rules because data-dictionary.csv was not supplied."
+Missing values,Preserve and report,No missing/blank values were found in the supplied 24 x 6 input. Future missing values must not be silently replaced.
+Duplicate handling,No deduplication performed,No duplicate rows or event_id values were found.
+Scope,Fictional practice lab,"No real systems, accounts, or production assets were accessed."
+Unavailable companion files,data-dictionary.csv and validation-template.csv,Not included in the uploads; this workbook supplies a documented validation log without claiming to reproduce the missing template.
